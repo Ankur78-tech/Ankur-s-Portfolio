@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ankur Yadav — QA Automation Engineer</title>
+  <meta name="description" content="Portfolio of Ankur Yadav — QA Automation Engineer with 4+ years of experience in test automation across Finance, Trade Equity, and Insurance domains." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== Cursor Glow ===== -->
+  <div id="cursor-glow"></div>
+
+  <!-- ===== Canvas Background ===== -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- ===== Navigation ===== -->
+  <nav id="navbar" class="navbar">
+    <a href="#hero" class="nav-logo">&lt;AY /&gt;</a>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="nav-links" class="nav-links">
+      <li><a href="#about" data-section="about">About</a></li>
+      <li><a href="#experience" data-section="experience">Experience</a></li>
+      <li><a href="#projects" data-section="projects">Projects</a></li>
+      <li><a href="#skills" data-section="skills">Skills</a></li>
+      <li><a href="#certifications" data-section="certifications">Certifications</a></li>
+      <li><a href="#contact" data-section="contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== Hero Section ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Ankur Yadav</h1>
+      <div class="hero-role-wrapper">
+        <span class="hero-role-prefix">I'm a&nbsp;</span>
+        <span id="typed-role" class="hero-role-typed"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-tagline">4+ years of crafting reliable test automation in Finance, Trade Equity &amp; Insurance</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        <a href="#experience" class="btn btn-outline">View My Work</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat" data-count="4">
+          <span class="stat-number">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat" data-count="500">
+          <span class="stat-number">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Test Scenarios</span>
+        </div>
+        <div class="stat" data-count="200">
+          <span class="stat-number">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Defects Managed</span>
+        </div>
+        <div class="stat" data-count="98">
+          <span class="stat-number">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">API Coverage</span>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <div class="mouse">
+        <div class="mouse-wheel"></div>
+      </div>
+      <p>Scroll Down</p>
+    </a>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <p>QA Automation Engineer with <strong>4+ years</strong> of hands-on experience in test automation across <strong>Finance, Trade Equity, and Insurance</strong> domains.</p>
+          <p>Proficient in designing and maintaining automated test frameworks using <strong>Selenium WebDriver, Cypress, and Taiko</strong>, with strong expertise in API testing via <strong>REST Assured and Postman</strong>.</p>
+          <p>Experienced in building <strong>CI/CD pipelines</strong> using Jenkins, working in <strong>Agile/Scrum</strong> environments, and leveraging <strong>GitHub Copilot</strong> to accelerate test script development. Consistently reduced manual testing effort and improved release velocity across multiple client teams.</p>
+        </div>
+        <div class="about-info-cards">
+          <div class="info-card">
+            <div class="info-card-icon">📍</div>
+            <div class="info-card-text">
+              <span class="info-card-label">Location</span>
+              <span class="info-card-value">Sector 75, Noida, India</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">🎓</div>
+            <div class="info-card-text">
+              <span class="info-card-label">Education</span>
+              <span class="info-card-value">B.Tech — AKTU University, 2021</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">🏆</div>
+            <div class="info-card-text">
+              <span class="info-card-label">Recognition</span>
+              <span class="info-card-value">Top Specialist Award — Darwin Box</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">🤖</div>
+            <div class="info-card-text">
+              <span class="info-card-label">AI-Assisted QA</span>
+              <span class="info-card-value">GitHub Copilot, ChatGPT, Prompt Engineering</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Experience Section ===== -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <h2 class="section-title reveal">Professional Experience</h2>
+      <div class="timeline">
+        <!-- Coforge -->
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-company">Coforge</h3>
+                <p class="timeline-role">Senior Test Engineer — Finance &amp; US Trade Equity Domain</p>
+              </div>
+              <span class="timeline-date">May 2025 – Present</span>
+            </div>
+            <span class="timeline-location">Noida, India</span>
+            <ul class="timeline-bullets">
+              <li>Automated <strong>60+</strong> end-to-end web test cases using JavaScript/Taiko, executed via Orchestrator, reducing regression cycle time by <strong>~35%</strong>.</li>
+              <li>Designed and tracked <strong>120+</strong> test cases in Rally covering US trade equity workflows and SWIFT message flows (MT541, MT543, RTM monitoring).</li>
+              <li>Developed and validated <strong>40+</strong> API test cases using Postman and REST Assured, ensuring <strong>98%</strong> coverage across critical microservice endpoints.</li>
+              <li>Built and maintained Cypress-based test automation scripts for modern web UI components, integrated into Jenkins CI/CD pipeline.</li>
+              <li>Collaborated with a 6-member QA team via Git/SourceTree for version control, branch management, and test integration.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">Taiko</span>
+              <span class="tag">Cypress</span>
+              <span class="tag">REST Assured</span>
+              <span class="tag">Jenkins</span>
+              <span class="tag">Rally</span>
+            </div>
+          </div>
+        </div>
+        <!-- Mercer -->
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-company">Mercer</h3>
+                <p class="timeline-role">QA Engineer — Health &amp; Welfare Domain</p>
+              </div>
+              <span class="timeline-date">Mar 2022 – Apr 2025</span>
+            </div>
+            <span class="timeline-location">Noida, India</span>
+            <ul class="timeline-bullets">
+              <li>Streamlined end-to-end test automation using Selenium WebDriver, reducing manual testing effort by <strong>40%</strong> and increasing release frequency by <strong>30%</strong>.</li>
+              <li>Designed <strong>150+</strong> reusable BDD scripts with Cucumber, maintaining consistent test coverage across <strong>8+</strong> sprint cycles per quarter.</li>
+              <li>Automated regression, smoke, and integration test suites covering <strong>500+</strong> test scenarios; reviewed execution results via TestNG and Extent Reports.</li>
+              <li>Leveraged GitHub Copilot and GenAI tools to reduce test script authoring time by <strong>~25%</strong> and improve coverage consistency.</li>
+              <li>Managed bug lifecycle for <strong>200+</strong> defects across JIRA and Zendesk, ensuring timely resolution and clear stakeholder communication.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">Selenium</span>
+              <span class="tag">Cucumber</span>
+              <span class="tag">TestNG</span>
+              <span class="tag">JIRA</span>
+              <span class="tag">GitHub Copilot</span>
+              <span class="tag">Extent Reports</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2 class="section-title reveal">Key Projects</h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card glass-card reveal">
+          <div class="project-icon">🏦</div>
+          <h3 class="project-title">Global Banking &amp; Investment Platform</h3>
+          <p class="project-client">SEI (Coforge) — Trading, Custody &amp; Settlement Systems</p>
+          <ul class="project-bullets">
+            <li>Automated regression, smoke, and integration testing for trading and settlement systems using Taiko, TestNG, and Jenkins.</li>
+            <li>Used GitHub Copilot and Microsoft Copilot for test script creation and debugging, cutting scripting time by <strong>20%</strong>.</li>
+            <li>Maintained Extent Reports dashboards used by 3 client stakeholders for go/no-go release decisions.</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">Taiko</span>
+            <span class="tag">TestNG</span>
+            <span class="tag">Jenkins</span>
+            <span class="tag">Copilot</span>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card glass-card reveal">
+          <div class="project-icon">🏥</div>
+          <h3 class="project-title">Health &amp; Benefits Platform</h3>
+          <p class="project-client">Mercer — Clients: Airbus &amp; ABB</p>
+          <ul class="project-bullets">
+            <li>Developed and maintained automated test scripts using Selenium, TestNG, and Jenkins in a CI/CD environment for 2 enterprise clients.</li>
+            <li>Performed regression, smoke, integration, and data-driven testing across <strong>500+</strong> scenarios; generated detailed Extent Reports per release.</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">Selenium</span>
+            <span class="tag">TestNG</span>
+            <span class="tag">Jenkins</span>
+            <span class="tag">CI/CD</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills Section ===== -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h2 class="section-title reveal">Technical Skills</h2>
+      <div class="skills-grid">
+        <!-- Automation -->
+        <div class="skill-category glass-card reveal">
+          <div class="skill-cat-icon">⚙️</div>
+          <h3>Automation Frameworks</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="95">Selenium WebDriver</span>
+            <span class="skill-tag" data-level="90">Cypress</span>
+            <span class="skill-tag" data-level="88">Taiko</span>
+            <span class="skill-tag" data-level="92">TestNG</span>
+            <span class="skill-tag" data-level="85">BDD Cucumber</span>
+            <span class="skill-tag" data-level="80">Extent Reports</span>
+          </div>
+        </div>
+        <!-- API -->
+        <div class="skill-category glass-card reveal">
+          <div class="skill-cat-icon">🔌</div>
+          <h3>API &amp; Backend Testing</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="92">REST Assured</span>
+            <span class="skill-tag" data-level="90">Postman</span>
+            <span class="skill-tag" data-level="85">Microservices</span>
+            <span class="skill-tag" data-level="80">JSON</span>
+            <span class="skill-tag" data-level="75">XML</span>
+          </div>
+        </div>
+        <!-- Languages -->
+        <div class="skill-category glass-card reveal">
+          <div class="skill-cat-icon">💻</div>
+          <h3>Programming Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">Java</span>
+            <span class="skill-tag" data-level="85">JavaScript</span>
+            <span class="skill-tag" data-level="75">Python</span>
+            <span class="skill-tag" data-level="80">SQL</span>
+          </div>
+        </div>
+        <!-- DevOps -->
+        <div class="skill-category glass-card reveal">
+          <div class="skill-cat-icon">🚀</div>
+          <h3>DevOps &amp; CI/CD</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="88">Jenkins</span>
+            <span class="skill-tag" data-level="82">Maven</span>
+            <span class="skill-tag" data-level="78">Docker</span>
+            <span class="skill-tag" data-level="90">Git</span>
+            <span class="skill-tag" data-level="75">SourceTree</span>
+            <span class="skill-tag" data-level="70">AWS</span>
+          </div>
+        </div>
+        <!-- Test Management -->
+        <div class="skill-category glass-card reveal">
+          <div class="skill-cat-icon">📋</div>
+          <h3>Test Management</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="92">JIRA</span>
+            <span class="skill-tag" data-level="85">Rally</span>
+            <span class="skill-tag" data-level="80">Zendesk</span>
+            <span class="skill-tag" data-level="90">Regression</span>
+            <span class="skill-tag" data-level="88">Integration</span>
+            <span class="skill-tag" data-level="82">Data-Driven</span>
+          </div>
+        </div>
+        <!-- AI -->
+        <div class="skill-category glass-card reveal">
+          <div class="skill-cat-icon">🤖</div>
+          <h3>AI-Assisted Testing</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="88">GitHub Copilot</span>
+            <span class="skill-tag" data-level="85">ChatGPT</span>
+            <span class="skill-tag" data-level="80">Prompt Engineering</span>
+          </div>
+        </div>
+        <!-- Methodologies -->
+        <div class="skill-category glass-card reveal">
+          <div class="skill-cat-icon">🔄</div>
+          <h3>Methodologies</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="92">Agile</span>
+            <span class="skill-tag" data-level="90">Scrum</span>
+            <span class="skill-tag" data-level="88">SDLC</span>
+            <span class="skill-tag" data-level="85">Sprint Planning</span>
+            <span class="skill-tag" data-level="82">Test Planning</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Certifications & Education ===== -->
+  <section id="certifications" class="section certifications">
+    <div class="container">
+      <h2 class="section-title reveal">Certifications &amp; Education</h2>
+      <div class="certs-grid">
+        <div class="cert-group reveal">
+          <h3 class="cert-group-title">🎖️ Certifications</h3>
+          <div class="cert-card glass-card">
+            <div class="cert-badge">☕</div>
+            <div>
+              <h4>Java with Data Structures</h4>
+              <p>Certified — Udemy / Online Platform</p>
+            </div>
+          </div>
+          <div class="cert-card glass-card">
+            <div class="cert-badge">🧪</div>
+            <div>
+              <h4>Selenium WebDriver with Java</h4>
+              <p>Practical test automation training</p>
+            </div>
+          </div>
+        </div>
+        <div class="cert-group reveal">
+          <h3 class="cert-group-title">🎓 Education</h3>
+          <div class="cert-card glass-card">
+            <div class="cert-badge">🏛️</div>
+            <div>
+              <h4>Bachelor of Technology (B.Tech)</h4>
+              <p>Inderprastha Engineering College, AKTU University</p>
+              <p class="cert-meta">Ghaziabad, India | Graduated: 2021</p>
+            </div>
+          </div>
+        </div>
+        <div class="cert-group reveal">
+          <h3 class="cert-group-title">🏆 Awards</h3>
+          <div class="cert-card glass-card award-card">
+            <div class="cert-badge">⭐</div>
+            <div>
+              <h4>Top Specialist Award</h4>
+              <p>Darwin Box — For leading and delivering high-stakes projects with precision under peak workload conditions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <p class="contact-subtitle reveal">Interested in collaborating or have a role in mind? Let's connect!</p>
+      <div class="contact-grid reveal">
+        <a href="mailto:ankur160896@gmail.com" class="contact-card glass-card" id="contact-email">
+          <div class="contact-icon">✉️</div>
+          <h4>Email</h4>
+          <p>ankur160896@gmail.com</p>
+        </a>
+        <a href="tel:+919648961810" class="contact-card glass-card" id="contact-phone">
+          <div class="contact-icon">📱</div>
+          <h4>Phone</h4>
+          <p>+91 9648961810</p>
+        </a>
+        <a href="https://linkedin.com/in/" target="_blank" rel="noopener noreferrer" class="contact-card glass-card" id="contact-linkedin">
+          <div class="contact-icon">💼</div>
+          <h4>LinkedIn</h4>
+          <p>Connect with me</p>
+        </a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-card glass-card" id="contact-github">
+          <div class="contact-icon">🐙</div>
+          <h4>GitHub</h4>
+          <p>View my code</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>&copy; 2026 Ankur Yadav. Crafted with precision.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
